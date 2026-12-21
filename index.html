@@ -1,0 +1,805 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nanda Kumar S — Data Science &amp; Analytics Portfolio</title>
+  <meta name="description" content="Creative Data Science portfolio of Nanda Kumar S — B.E CSE fresher from Vellore specializing in Python, SQL, Pandas, EDA, Power BI, and Machine Learning." />
+  <meta property="og:title" content="Nanda Kumar S — Data Science Portfolio" />
+  <meta property="og:description" content="Turning raw datasets into clear, data-driven stories. Explore projects in Python, SQL, EDA, and Machine Learning." />
+  <meta property="og:type" content="website" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%231C2230'/%3E%3Cstop offset='1' stop-color='%230D0F14'/%3E%3C/linearGradient%3E%3ClinearGradient id='k' x1='0' y1='1' x2='1' y2='0'%3E%3Cstop offset='0' stop-color='%231F5EFF'/%3E%3Cstop offset='1' stop-color='%236EA0FF'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect x='1' y='1' width='46' height='46' rx='13' fill='url(%23g)' stroke='%231F5EFF' stroke-opacity='0.45' stroke-width='1.5'/%3E%3Cpath d='M12 34V14L24 34V14' fill='none' stroke='%23F6F4EF' stroke-width='3.6' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M36 14L25 24.5L36.5 34' fill='none' stroke='url(%23k)' stroke-width='3.6' stroke-linecap='round' stroke-linejoin='round'/%3E%3Ccircle cx='36.5' cy='13.5' r='3.3' fill='%23E85D3F'/%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <!-- Scroll Progress Bar -->
+  <div class="scroll-progress" aria-hidden="true">
+    <div class="scroll-progress__bar" id="scrollProgressBar"></div>
+  </div>
+
+  <!-- Header / Navigation -->
+  <header class="site-header" id="siteHeader">
+    <div class="container nav-wrap">
+      <a href="#top" class="brand" aria-label="Nanda Kumar S home">
+        <span class="brand__mark" aria-hidden="true">
+          <svg viewBox="0 0 48 48" width="42" height="42" class="nk-logo">
+            <defs>
+              <linearGradient id="nkBg" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0%" stop-color="#1d2433" />
+                <stop offset="100%" stop-color="#0d1016" />
+              </linearGradient>
+              <linearGradient id="nkStroke" x1="0" y1="1" x2="1" y2="0">
+                <stop offset="0%" stop-color="#1f5eff" />
+                <stop offset="100%" stop-color="#7ca9ff" />
+              </linearGradient>
+              <linearGradient id="nkRim" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0%" stop-color="#1f5eff" stop-opacity="0.85" />
+                <stop offset="55%" stop-color="#f6f4ef" stop-opacity="0.16" />
+                <stop offset="100%" stop-color="#e85d3f" stop-opacity="0.7" />
+              </linearGradient>
+            </defs>
+            <rect x="1.25" y="1.25" width="45.5" height="45.5" rx="13.5" fill="url(#nkBg)" stroke="url(#nkRim)" stroke-width="1.5" />
+            <path d="M9 12h4M9 36h4" stroke="#ffffff" stroke-opacity="0.14" stroke-width="1" stroke-linecap="round" />
+            <path d="M12.5 33.5V14.5L23.5 33.5V14.5" fill="none" stroke="#f6f4ef" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
+            <path d="M35.5 14.5L25 24.4L36 33.5" fill="none" stroke="url(#nkStroke)" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
+            <circle cx="36" cy="13.8" r="4.6" fill="#e85d3f" fill-opacity="0.24" />
+            <circle cx="36" cy="13.8" r="2.8" fill="#e85d3f" />
+          </svg>
+        </span>
+        <span class="brand__meta">
+          <span class="brand__name">Nanda Kumar S</span>
+          <span class="brand__role">Data Science · Fresher</span>
+        </span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#education">Credentials</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="icon-btn" id="themeToggle" type="button" aria-label="Toggle color theme" title="Toggle Light / Dark theme">
+          <svg class="icon-sun" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"></path>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+
+        <a href="./assets/Nanda_Kumar_S_Resume.pdf" download="Nanda_Kumar_S_Resume.pdf" class="btn btn--sm btn--dark nav-resume-btn">
+          <span>Resume</span>
+          <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+            <polyline points="7 10 12 15 17 10"></polyline>
+            <line x1="12" y1="15" x2="12" y2="3"></line>
+          </svg>
+        </a>
+
+        <button class="icon-btn menu-toggle" id="menuToggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobileDrawer">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <line x1="4" y1="7" x2="20" y2="7"></line>
+            <line x1="4" y1="12" x2="20" y2="12"></line>
+            <line x1="4" y1="17" x2="14" y2="17"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <div class="mobile-drawer" id="mobileDrawer" aria-hidden="true">
+    <div class="mobile-drawer__backdrop" data-close-drawer></div>
+    <aside class="mobile-drawer__panel" role="dialog" aria-label="Mobile navigation">
+      <div class="mobile-drawer__head">
+        <span class="brand__mark" aria-hidden="true">
+          <svg viewBox="0 0 48 48" width="40" height="40" class="nk-logo">
+            <rect x="1.25" y="1.25" width="45.5" height="45.5" rx="13.5" fill="url(#nkBg)" stroke="url(#nkRim)" stroke-width="1.5" />
+            <path d="M12.5 33.5V14.5L23.5 33.5V14.5" fill="none" stroke="#f6f4ef" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
+            <path d="M35.5 14.5L25 24.4L36 33.5" fill="none" stroke="url(#nkStroke)" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
+            <circle cx="36" cy="13.8" r="4.6" fill="#e85d3f" fill-opacity="0.24" />
+            <circle cx="36" cy="13.8" r="2.8" fill="#e85d3f" />
+          </svg>
+        </span>
+        <button class="icon-btn" type="button" aria-label="Close menu" data-close-drawer>
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+      <nav class="mobile-drawer__links">
+        <a href="#about" data-close-drawer><span>01</span> About</a>
+        <a href="#projects" data-close-drawer><span>02</span> Projects</a>
+        <a href="#skills" data-close-drawer><span>03</span> Skills</a>
+        <a href="#education" data-close-drawer><span>04</span> Credentials</a>
+        <a href="#contact" data-close-drawer><span>05</span> Contact</a>
+      </nav>
+      <div class="mobile-drawer__footer">
+        <a href="./assets/Nanda_Kumar_S_Resume.pdf" download="Nanda_Kumar_S_Resume.pdf" class="btn btn--primary btn--block">Download Resume (PDF)</a>
+        <div class="mobile-drawer__socials">
+          <a href="https://www.linkedin.com/in/nanda-kumar-s-a237b43b1" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+          <a href="https://github.com/snandakumar621-debug" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+        </div>
+      </div>
+    </aside>
+  </div>
+
+  <main id="top">
+    <!-- Hero Section -->
+    <section class="hero grid-paper">
+      <canvas id="heroCanvas" class="hero__canvas" aria-hidden="true"></canvas>
+
+      <div class="container hero__grid">
+        <div class="hero__content">
+          <div class="status-pill reveal">
+            <span class="status-pill__dot" aria-hidden="true"></span>
+            <span>Open to Data Science &amp; Analytics Roles</span>
+          </div>
+
+          <h1 class="hero__title reveal">
+            Turning raw data into
+            <span class="serif-italic">sharp, real-world</span>
+            insights.
+          </h1>
+
+          <p class="hero__lead reveal">
+            Hi, I’m <strong>Nanda Kumar S</strong> — a motivated Data Science fresher from
+            <strong>Vellore, Tamil Nadu</strong> with a strong foundation in Python, SQL,
+            exploratory data analysis, visualization, and machine learning concepts.
+          </p>
+
+          <div class="hero__cta reveal">
+            <a href="#projects" class="btn btn--primary">
+              <span>Explore Case Studies</span>
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+                <polyline points="12 5 19 12 12 19"></polyline>
+              </svg>
+            </a>
+            <a href="./assets/Nanda_Kumar_S_Resume.pdf" download="Nanda_Kumar_S_Resume.pdf" class="btn btn--outline">
+              <span>Download CV</span>
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                <polyline points="7 10 12 15 17 10"></polyline>
+                <line x1="12" y1="15" x2="12" y2="3"></line>
+              </svg>
+            </a>
+          </div>
+
+          <div class="hero__links reveal">
+            <a href="https://github.com/snandakumar621-debug" target="_blank" rel="noopener noreferrer" class="text-link">
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true">
+                <path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.02 10.02 0 0 0 22 12.017C22 6.484 17.522 2 12 2z"></path>
+              </svg>
+              <span>GitHub</span>
+            </a>
+            <span class="hero__link-sep" aria-hidden="true">/</span>
+            <a href="https://www.linkedin.com/in/nanda-kumar-s-a237b43b1" target="_blank" rel="noopener noreferrer" class="text-link">
+              <svg viewBox="0 0 24 24" width="15" height="15" fill="currentColor" aria-hidden="true">
+                <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"></path>
+              </svg>
+              <span>LinkedIn</span>
+            </a>
+            <span class="hero__link-sep" aria-hidden="true">/</span>
+            <button type="button" class="text-link copy-trigger" data-copy="snandakumar621@gmail.com" data-copy-label="Email">
+              <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="2" y="4" width="20" height="16" rx="2"></rect>
+                <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+              </svg>
+              <span>snandakumar621@gmail.com</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Editorial Portrait Card -->
+        <div class="hero__visual reveal">
+          <div class="portrait-stage">
+            <div class="portrait-stage__plane portrait-stage__plane--cobalt" aria-hidden="true"></div>
+            <div class="portrait-stage__plane portrait-stage__plane--coral" aria-hidden="true"></div>
+
+            <figure class="portrait-card">
+              <div class="portrait-card__topbar">
+                <div class="photo-switcher" role="tablist" aria-label="Switch portrait photo">
+                  <button type="button" class="photo-switch-btn is-active" role="tab" aria-selected="true" data-photo="studio">01 Studio</button>
+                  <button type="button" class="photo-switch-btn" role="tab" aria-selected="false" data-photo="outdoor">02 Outdoor</button>
+                </div>
+                <span class="portrait-card__dots" aria-hidden="true"><i></i><i></i><i></i></span>
+              </div>
+              <div class="portrait-card__frame portrait-card__frame--dark">
+                <img
+                  id="heroPortraitImg"
+                  src="./assets/nanda-studio.jpg"
+                  alt="Studio portrait of Nanda Kumar S in a black shirt"
+                  class="portrait-card__img"
+                  width="1086"
+                  height="1448"
+                  loading="eager"
+                />
+                <span class="portrait-tag" id="heroPortraitTag">Studio · Portrait</span>
+              </div>
+              <figcaption class="portrait-card__caption">
+                <div>
+                  <span class="portrait-card__name">Nanda Kumar S</span>
+                  <span class="portrait-card__sub">B.E CSE · Fresher</span>
+                </div>
+                <span class="portrait-card__coords">12.92°N, 79.13°E</span>
+              </figcaption>
+            </figure>
+
+            <!-- Floating Data Badges -->
+            <div class="float-badge float-badge--top">
+              <span class="float-badge__icon float-badge__icon--blue">Py</span>
+              <div>
+                <strong>Python · SQL</strong>
+                <small>Core Analytics Stack</small>
+              </div>
+            </div>
+
+            <div class="float-badge float-badge--bottom">
+              <span class="float-badge__pulse" aria-hidden="true"></span>
+              <div>
+                <strong>CGPA 7.2 / 10</strong>
+                <small>Vellore, Tamil Nadu</small>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Bottom Ticker Strip -->
+      <div class="marquee" aria-label="Technical focus areas">
+        <div class="marquee__track">
+          <span>Python</span><i>✦</i>
+          <span>SQL</span><i>✦</i>
+          <span>Pandas</span><i>✦</i>
+          <span>NumPy</span><i>✦</i>
+          <span>Data Cleaning</span><i>✦</i>
+          <span>Exploratory Data Analysis</span><i>✦</i>
+          <span>Power BI</span><i>✦</i>
+          <span>Matplotlib</span><i>✦</i>
+          <span>Seaborn</span><i>✦</i>
+          <span>Scikit-learn</span><i>✦</i>
+          <span>Excel</span><i>✦</i>
+          <span>Git &amp; GitHub</span><i>✦</i>
+          <!-- duplicate for seamless loop -->
+          <span>Python</span><i>✦</i>
+          <span>SQL</span><i>✦</i>
+          <span>Pandas</span><i>✦</i>
+          <span>NumPy</span><i>✦</i>
+          <span>Data Cleaning</span><i>✦</i>
+          <span>Exploratory Data Analysis</span><i>✦</i>
+          <span>Power BI</span><i>✦</i>
+          <span>Matplotlib</span><i>✦</i>
+          <span>Seaborn</span><i>✦</i>
+          <span>Scikit-learn</span><i>✦</i>
+          <span>Excel</span><i>✦</i>
+          <span>Git &amp; GitHub</span><i>✦</i>
+        </div>
+      </div>
+    </section>
+
+    <!-- About / Snapshot Section -->
+    <section class="section about" id="about">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">01 / Profile Summary</span>
+          <h2 class="section-title">Curious mind. <span class="serif-italic">Structured</span> analysis.</h2>
+        </div>
+
+        <div class="bento-grid">
+          <article class="bento-card bento-card--wide reveal">
+            <span class="mono-label">SUMMARY</span>
+            <p class="about-copy">
+              Motivated Data Science fresher with a strong foundation in
+              <strong>Python, SQL, and Data Analysis</strong>. Skilled in data cleaning,
+              exploratory data analysis (EDA), data visualization, and basic machine learning
+              concepts. Hands-on experience with <strong>Pandas, NumPy, Matplotlib, Power BI,
+              and Excel</strong> — passionate about solving real-world problems using
+              data-driven insights.
+            </p>
+            <div class="about-chips">
+              <span>Data Cleaning</span>
+              <span>EDA</span>
+              <span>Storytelling with Dashboards</span>
+              <span>Predictive Modeling</span>
+            </div>
+          </article>
+
+          <figure class="bento-photo-card reveal">
+            <img
+              src="./assets/nanda-outdoor.jpg"
+              alt="Outdoor portrait of Nanda Kumar S in a white polo shirt"
+              class="bento-photo-card__img"
+              width="1122"
+              height="1402"
+              loading="lazy"
+            />
+            <figcaption class="bento-photo-card__caption">
+              <span class="mono-tag mono-tag--light">OFF-DUTY // 02</span>
+              <strong>Vellore, Tamil Nadu</strong>
+              <small>Curious mind · Data-driven builder</small>
+            </figcaption>
+          </figure>
+
+          <article class="bento-card bento-card--ink reveal">
+            <span class="mono-label mono-label--muted">PORTFOLIO SNAPSHOT</span>
+            <div class="stat-row">
+              <div class="stat-item">
+                <span class="stat-item__num">03</span>
+                <span class="stat-item__label">Data Projects</span>
+              </div>
+              <div class="stat-item">
+                <span class="stat-item__num">02</span>
+                <span class="stat-item__label">Certificates</span>
+              </div>
+              <div class="stat-item">
+                <span class="stat-item__num">7.2</span>
+                <span class="stat-item__label">B.E CGPA / 10</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="bento-card reveal">
+            <span class="mono-label">FOCUS &amp; STATUS</span>
+            <h3 class="bento-card__title">Data Science &amp; Analytics</h3>
+            <p class="bento-card__text">Fresher open to on-site, hybrid, and remote Data Analyst, Junior Data Scientist, or BI roles — turning messy datasets into dashboards and predictions.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="section projects grid-paper" id="projects">
+      <div class="container">
+        <div class="section-head section-head--split reveal">
+          <div>
+            <span class="eyebrow">02 / Selected Case Studies</span>
+            <h2 class="section-title">Featured <span class="serif-italic">data</span> projects.</h2>
+          </div>
+          <p class="section-subtitle">
+            Each card includes a live interactive explorer — click <strong>Open Interactive Demo</strong>
+            to inspect the analytical workflow and try a client-side simulation.
+          </p>
+        </div>
+
+        <div class="projects-grid">
+          <!-- Project 1: Google Pay Expense Sharing -->
+          <article class="project-card reveal" data-project="gpay">
+            <div class="project-card__visual project-card__visual--blue">
+              <span class="project-index">01 / ANALYTICS SYSTEM</span>
+              <div class="mini-viz mini-viz--gpay" aria-hidden="true">
+                <div class="mini-bars">
+                  <div class="mini-bar-row"><span>A</span><i style="width: 82%"></i><em>+₹640</em></div>
+                  <div class="mini-bar-row"><span>B</span><i class="is-coral" style="width: 48%"></i><em>-₹320</em></div>
+                  <div class="mini-bar-row"><span>C</span><i class="is-coral" style="width: 34%"></i><em>-₹210</em></div>
+                  <div class="mini-bar-row"><span>D</span><i class="is-mint" style="width: 24%"></i><em>-₹110</em></div>
+                </div>
+                <div class="mini-flow">
+                  <span>Raw Txns: 12</span>
+                  <span>→</span>
+                  <strong>3 Optimized Settlements</strong>
+                </div>
+              </div>
+            </div>
+
+            <div class="project-card__body">
+              <div class="project-tags">
+                <span>Python</span>
+                <span>Pandas</span>
+                <span>Matplotlib</span>
+                <span>Optimization</span>
+              </div>
+              <h3 class="project-card__title">Google Pay Expense Sharing Analysis System</h3>
+              <p class="project-card__desc">
+                Developed a Google Pay–inspired expense sharing system using Python and data analytics.
+                Implemented equal and weighted splitting, optimized settlement transactions, and handled
+                uneven contributions, refunds, and partial payments with visual spending trends.
+              </p>
+              <div class="project-card__footer">
+                <button type="button" class="btn-link open-project-btn" data-project="gpay">
+                  <span>Open Interactive Demo</span>
+                  <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <line x1="7" y1="17" x2="17" y2="7"></line>
+                    <polyline points="7 7 17 7 17 17"></polyline>
+                  </svg>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 2: Uber Ride Data Analysis -->
+          <article class="project-card reveal" data-project="uber">
+            <div class="project-card__visual project-card__visual--ink">
+              <span class="project-index">02 / EXPLORATORY DATA ANALYSIS</span>
+              <div class="mini-viz mini-viz--uber" aria-hidden="true">
+                <svg viewBox="0 0 320 110" class="sparkline-svg" preserveAspectRatio="none">
+                  <defs>
+                    <linearGradient id="uberGrad" x1="0" y1="0" x2="0" y2="1">
+                      <stop offset="0%" stop-color="#E85D3F" stop-opacity="0.45" />
+                      <stop offset="100%" stop-color="#E85D3F" stop-opacity="0" />
+                    </linearGradient>
+                  </defs>
+                  <path d="M0,92 L28,88 L56,82 L84,48 L112,26 L140,60 L168,54 L196,42 L224,18 L252,22 L280,58 L320,86 L320,110 L0,110 Z" fill="url(#uberGrad)" />
+                  <path d="M0,92 L28,88 L56,82 L84,48 L112,26 L140,60 L168,54 L196,42 L224,18 L252,22 L280,58 L320,86" fill="none" stroke="#E85D3F" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" />
+                  <circle cx="112" cy="26" r="4.5" fill="#F6F4EF" stroke="#E85D3F" stroke-width="2.5" />
+                  <circle cx="224" cy="18" r="4.5" fill="#F6F4EF" stroke="#E85D3F" stroke-width="2.5" />
+                </svg>
+                <div class="sparkline-labels">
+                  <span>00:00</span>
+                  <span>09:00 Peak</span>
+                  <span>18:00 Peak</span>
+                  <span>23:00</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="project-card__body">
+              <div class="project-tags">
+                <span>Python</span>
+                <span>Data Cleaning</span>
+                <span>Matplotlib</span>
+                <span>Seaborn</span>
+              </div>
+              <h3 class="project-card__title">Uber Ride Data Analysis</h3>
+              <p class="project-card__desc">
+                Cleaned and processed ride datasets using Python to eliminate inconsistencies. Performed
+                exploratory data analysis to uncover peak hours and rider demand patterns, communicating
+                findings through clear Matplotlib and Seaborn visualizations.
+              </p>
+              <div class="project-card__footer">
+                <button type="button" class="btn-link open-project-btn" data-project="uber">
+                  <span>Open Interactive Demo</span>
+                  <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <line x1="7" y1="17" x2="17" y2="7"></line>
+                    <polyline points="7 7 17 7 17 17"></polyline>
+                  </svg>
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 3: IPL Cricket Analysis -->
+          <article class="project-card reveal" data-project="ipl">
+            <div class="project-card__visual project-card__visual--emerald">
+              <span class="project-index">03 / MACHINE LEARNING &amp; EDA</span>
+              <div class="mini-viz mini-viz--ipl" aria-hidden="true">
+                <div class="rf-badge">Random Forest · Feature Signals</div>
+                <div class="mini-bars">
+                  <div class="mini-bar-row"><span>Form</span><i class="is-mint" style="width: 86%"></i><em>0.31</em></div>
+                  <div class="mini-bar-row"><span>Venue</span><i class="is-mint" style="width: 66%"></i><em>0.24</em></div>
+                  <div class="mini-bar-row"><span>Toss</span><i class="is-mint" style="width: 48%"></i><em>0.18</em></div>
+                  <div class="mini-bar-row"><span>PP Score</span><i class="is-mint" style="width: 74%"></i><em>0.27</em></div>
+                </div>
+              </div>
+            </div>
+
+            <div class="project-card__body">
+              <div class="project-tags">
+                <span>Python</span>
+                <span>Pandas</span>
+                <span>Scikit-learn</span>
+                <span>Random Forest</span>
+              </div>
+              <h3 class="project-card__title">IPL Cricket Analysis &amp; Match Prediction</h3>
+              <p class="project-card__desc">
+                Built an end-to-end IPL Cricket Analysis &amp; Match Prediction pipeline with Python,
+                Pandas, and Scikit-learn. Conducted advanced EDA, feature engineering, and Random Forest
+                modeling to predict outcomes alongside interactive team and player insights.
+              </p>
+              <div class="project-card__footer">
+                <button type="button" class="btn-link open-project-btn" data-project="ipl">
+                  <span>Open Interactive Demo</span>
+                  <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <line x1="7" y1="17" x2="17" y2="7"></line>
+                    <polyline points="7 7 17 7 17 17"></polyline>
+                  </svg>
+                </button>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <p class="projects-note reveal">
+          <span class="mono-tag">NOTE</span> Miniature previews and modal simulators use illustrative sample data for interactive demonstration.
+          Browse source repositories on <a href="https://github.com/snandakumar621-debug" target="_blank" rel="noopener noreferrer">GitHub ↗</a>.
+        </p>
+      </div>
+    </section>
+
+    <!-- Skills & Analytical Process Section -->
+    <section class="section skills" id="skills">
+      <div class="container">
+        <div class="section-head section-head--split reveal">
+          <div>
+            <span class="eyebrow">03 / Technical Toolkit</span>
+            <h2 class="section-title">Stack &amp; <span class="serif-italic">analytical</span> workflow.</h2>
+          </div>
+
+          <div class="filter-tabs" role="tablist" aria-label="Filter skills by category">
+            <button type="button" class="filter-tab is-active" role="tab" aria-selected="true" data-filter="all">All</button>
+            <button type="button" class="filter-tab" role="tab" aria-selected="false" data-filter="programming">Programming</button>
+            <button type="button" class="filter-tab" role="tab" aria-selected="false" data-filter="analysis">Analysis &amp; ML</button>
+            <button type="button" class="filter-tab" role="tab" aria-selected="false" data-filter="viz">Visualization</button>
+            <button type="button" class="filter-tab" role="tab" aria-selected="false" data-filter="tools">Tools</button>
+          </div>
+        </div>
+
+        <div class="skills-grid" id="skillsGrid">
+          <div class="skill-card reveal" data-cat="programming">
+            <span class="skill-card__cat">PROGRAMMING</span>
+            <h3>Python</h3>
+            <p>Core scripting, data structures, analytics workflows &amp; ML pipelines.</p>
+          </div>
+          <div class="skill-card reveal" data-cat="programming">
+            <span class="skill-card__cat">PROGRAMMING</span>
+            <h3>SQL</h3>
+            <p>Structured querying, filtering, joins, grouping &amp; analytical aggregations.</p>
+          </div>
+          <div class="skill-card reveal" data-cat="analysis">
+            <span class="skill-card__cat">DATA ANALYSIS</span>
+            <h3>Pandas</h3>
+            <p>DataFrames, reshaping, merging, missing values &amp; groupby analysis.</p>
+          </div>
+          <div class="skill-card reveal" data-cat="analysis">
+            <span class="skill-card__cat">DATA ANALYSIS</span>
+            <h3>NumPy</h3>
+            <p>Fast vectorized arrays, numerical operations &amp; statistical calculations.</p>
+          </div>
+          <div class="skill-card reveal" data-cat="analysis">
+            <span class="skill-card__cat">DATA ANALYSIS</span>
+            <h3>Data Cleaning</h3>
+            <p>Deduplication, outlier handling, type normalization &amp; consistency checks.</p>
+          </div>
+          <div class="skill-card reveal" data-cat="analysis">
+            <span class="skill-card__cat">DATA ANALYSIS</span>
+            <h3>EDA</h3>
+            <p>Pattern discovery, distributions, correlations &amp; hypothesis checks.</p>
+          </div>
+          <div class="skill-card reveal" data-cat="viz">
+            <span class="skill-card__cat">VISUALIZATION</span>
+            <h3>Power BI</h3>
+            <p>Interactive business dashboards, KPI tracking &amp; visual storytelling.</p>
+          </div>
+          <div class="skill-card reveal" data-cat="viz">
+            <span class="skill-card__cat">VISUALIZATION</span>
+            <h3>Matplotlib</h3>
+            <p>Customizable charts, multi-plot layouts &amp; analytical figure design.</p>
+          </div>
+          <div class="skill-card reveal" data-cat="viz">
+            <span class="skill-card__cat">VISUALIZATION</span>
+            <h3>Seaborn</h3>
+            <p>Statistical visualizations, heatmaps, pairplots &amp; distribution curves.</p>
+          </div>
+          <div class="skill-card reveal" data-cat="viz">
+            <span class="skill-card__cat">VISUALIZATION</span>
+            <h3>Excel</h3>
+            <p>Pivot tables, lookup formulas, summary sheets &amp; quick reporting charts.</p>
+          </div>
+          <div class="skill-card reveal" data-cat="analysis">
+            <span class="skill-card__cat">MACHINE LEARNING</span>
+            <h3>Scikit-learn</h3>
+            <p>Feature engineering, train/test splits &amp; Random Forest classification.</p>
+          </div>
+          <div class="skill-card reveal" data-cat="tools">
+            <span class="skill-card__cat">TOOLS</span>
+            <h3>Jupyter · Git · GitHub</h3>
+            <p>Reproducible notebooks, version control &amp; collaborative code hosting.</p>
+          </div>
+        </div>
+
+        <!-- Interactive EDA Pipeline Stepper -->
+        <div class="workflow-panel reveal">
+          <div class="workflow-panel__head">
+            <span class="mono-label mono-label--muted">HOW I APPROACH DATA PROBLEMS</span>
+            <div class="workflow-steps" role="tablist" aria-label="Analytical workflow steps">
+              <button type="button" class="wf-btn is-active" data-step="0"><span>01</span> Clean</button>
+              <button type="button" class="wf-btn" data-step="1"><span>02</span> Explore</button>
+              <button type="button" class="wf-btn" data-step="2"><span>03</span> Model</button>
+              <button type="button" class="wf-btn" data-step="3"><span>04</span> Visualize</button>
+            </div>
+          </div>
+          <div class="workflow-body" id="workflowBody">
+            <!-- Populated cleanly via JS -->
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education & Certificates Section -->
+    <section class="section credentials grid-paper" id="education">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">04 / Education &amp; Certificates</span>
+          <h2 class="section-title">Academic foundation &amp; <span class="serif-italic">verified</span> learning.</h2>
+        </div>
+
+        <div class="credentials-grid">
+          <!-- Education Card -->
+          <article class="edu-card reveal">
+            <div class="edu-card__head">
+              <span class="mono-label">DEGREE</span>
+              <span class="badge-chip">Undergraduate</span>
+            </div>
+            <h3 class="edu-card__college">Ganadipathy Tulsi’s Jain Engineering College, Vellore</h3>
+            <p class="edu-card__degree">B.E Computer Science and Engineering</p>
+
+            <div class="cgpa-meter">
+              <svg viewBox="0 0 120 120" class="cgpa-ring" aria-label="CGPA 7.2 out of 10">
+                <circle class="cgpa-ring__track" cx="60" cy="60" r="50" />
+                <circle class="cgpa-ring__fill" cx="60" cy="60" r="50" stroke-dasharray="314.16" stroke-dashoffset="87.96" />
+              </svg>
+              <div class="cgpa-meter__label">
+                <strong>7.2</strong>
+                <span>/ 10 CGPA</span>
+              </div>
+              <div class="cgpa-meter__text">
+                <p>Built core strength in programming, database systems, algorithms, and applied data analytics throughout Computer Science engineering.</p>
+              </div>
+            </div>
+          </article>
+
+          <!-- Certificates Column -->
+          <div class="cert-stack">
+            <article class="cert-card reveal">
+              <div class="cert-card__top">
+                <span class="cert-num">CERT // 01</span>
+                <span class="cert-mode">Online</span>
+              </div>
+              <h3>Data Science</h3>
+              <p class="cert-issuer">HCL GUVI Geek Network Pvt Ltd</p>
+              <a
+                href="https://www.guvi.in/share-certificate/815s756vwUr1871y3P"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn-link"
+              >
+                <span>Verify Certificate</span>
+                <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <line x1="7" y1="17" x2="17" y2="7"></line>
+                  <polyline points="7 7 17 7 17 17"></polyline>
+                </svg>
+              </a>
+            </article>
+
+            <article class="cert-card reveal">
+              <div class="cert-card__top">
+                <span class="cert-num">CERT // 02</span>
+                <span class="cert-mode">Online</span>
+              </div>
+              <h3>Cloud Computing and Data Analytics</h3>
+              <p class="cert-issuer">Naan Mudhalvan</p>
+              <span class="cert-meta-note">Tamil Nadu Skill Development Program</span>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section contact" id="contact">
+      <div class="container">
+        <div class="contact-box reveal">
+          <div class="contact-box__left">
+            <span class="eyebrow eyebrow--light">05 / Let’s Connect</span>
+            <h2 class="contact-title">
+              Ready to turn your data into <span class="serif-italic">decisions?</span>
+            </h2>
+            <p class="contact-lead">
+              I’m open to entry-level Data Science, Data Analyst, and Business Intelligence roles,
+              internships, and collaborative analytics projects.
+            </p>
+
+            <div class="contact-pills">
+              <button type="button" class="contact-pill copy-trigger" data-copy="snandakumar621@gmail.com" data-copy-label="Email address">
+                <div>
+                  <span class="contact-pill__label">EMAIL · CLICK TO COPY</span>
+                  <strong>snandakumar621@gmail.com</strong>
+                </div>
+                <span class="contact-pill__icon" aria-hidden="true">⧉</span>
+              </button>
+
+              <button type="button" class="contact-pill copy-trigger" data-copy="+91 9361758818" data-copy-label="Phone number">
+                <div>
+                  <span class="contact-pill__label">PHONE · CLICK TO COPY</span>
+                  <strong>+91 9361758818</strong>
+                </div>
+                <span class="contact-pill__icon" aria-hidden="true">⧉</span>
+              </button>
+            </div>
+
+            <div class="contact-socials">
+              <a href="https://www.linkedin.com/in/nanda-kumar-s-a237b43b1" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+              <a href="https://github.com/snandakumar621-debug" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+              <a href="./assets/Nanda_Kumar_S_Resume.pdf" download="Nanda_Kumar_S_Resume.pdf">Resume PDF ↓</a>
+            </div>
+          </div>
+
+          <form class="contact-form" id="contactForm" novalidate>
+            <h3>Send a quick message</h3>
+            <p class="contact-form__hint">Opens your email client pre-addressed to Nanda Kumar S.</p>
+
+            <label class="field">
+              <span>Your Name</span>
+              <input type="text" id="senderName" name="name" placeholder="e.g. Priya Raman" required />
+            </label>
+
+            <label class="field">
+              <span>Your Email</span>
+              <input type="email" id="senderEmail" name="email" placeholder="you@company.com" required />
+            </label>
+
+            <label class="field">
+              <span>Message</span>
+              <textarea id="senderMessage" name="message" rows="4" placeholder="Hi Nanda, I’d love to connect about a Data Analyst opportunity..." required></textarea>
+            </label>
+
+            <button type="submit" class="btn btn--coral btn--block">
+              <span>Compose Email</span>
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="22" y1="2" x2="11" y2="13"></line>
+                <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+              </svg>
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="brand__mark brand__mark--sm" aria-hidden="true">
+          <svg viewBox="0 0 48 48" width="34" height="34" class="nk-logo">
+            <rect x="1.25" y="1.25" width="45.5" height="45.5" rx="13.5" fill="url(#nkBg)" stroke="url(#nkRim)" stroke-width="1.5" />
+            <path d="M12.5 33.5V14.5L23.5 33.5V14.5" fill="none" stroke="#f6f4ef" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
+            <path d="M35.5 14.5L25 24.4L36 33.5" fill="none" stroke="url(#nkStroke)" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
+            <circle cx="36" cy="13.8" r="4.6" fill="#e85d3f" fill-opacity="0.24" />
+            <circle cx="36" cy="13.8" r="2.8" fill="#e85d3f" />
+          </svg>
+        </span>
+        <span>Nanda Kumar S · Vellore, Tamil Nadu, India</span>
+      </div>
+      <div class="footer-right">
+        <a href="#top">Back to top ↑</a>
+        <span class="footer-copy">© <span id="yearNow"></span> Nanda Kumar S</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Interactive Project Modal -->
+  <div class="modal" id="projectModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal__backdrop" data-close-modal></div>
+    <div class="modal__panel">
+      <div class="modal__header">
+        <div>
+          <span class="mono-label" id="modalEyebrow">PROJECT CASE STUDY</span>
+          <h3 class="modal__title" id="modalTitle">Project Title</h3>
+        </div>
+        <button type="button" class="icon-btn modal__close" aria-label="Close modal" data-close-modal>
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+      <div class="modal__content" id="modalContent">
+        <!-- Populated dynamically by script.js -->
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="./script.js"></script>
+</body>
+</html>
